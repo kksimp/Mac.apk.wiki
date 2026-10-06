@@ -29,18 +29,15 @@ Mac.apk tells apps it's a Mac.apk device. It doesn't claim to be a certified And
 
 That does cost some compatibility, mostly certain sign-in buttons and a few games. We think it's the right trade.
 
-## You approve every install
-
-If an app store running inside Mac.apk wants to install or remove something, macOS asks for your Touch ID or password first. The check happens outside the Android app, so no Android app can put software on your Mac, or take it off, without you. There's no setting to turn it off.
-
-## One app, one bundle
-
-Each Android app you install becomes a single Mac app with its saves inside it, instead of files spread around your home folder. That's what lets Mac.apk set your saves aside when you uninstall and put them back later. The catch is that dragging the app to the Trash deletes its saves too. See [[Managing Apps]].
-
-## Your folders are the phone's storage
-
-Android apps expect shared folders such as Pictures, Downloads and Documents. On Mac.apk those are your real Mac folders, so a photo an Android app saves turns up in `~/Pictures`. macOS's privacy prompts still apply on top of Android's permissions.
-
 ## Not a sandbox
 
 An Android app on Mac.apk runs with your macOS account's permissions, like any other Mac app you download. Mac.apk applies Android's permission rules to an app's Java code, but it isn't a security boundary and doesn't pretend to be. Only install APKs you trust.
+
+## Decisions explained elsewhere
+
+Some choices are easier to explain next to the feature they affect:
+
+- Why every store install asks for Touch ID: [[App Stores]]
+- Why an app's saves live inside the app: [[How Apps Are Installed]]
+- Why apps use your real Pictures, Downloads and Documents folders: [[Files and Privacy]]
+- Why there are no ads or in-app purchases: [[For Developers and Publishers]]

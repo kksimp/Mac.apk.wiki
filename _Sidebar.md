@@ -2,22 +2,30 @@
 
 **Getting started**
 - [[Installation]]
+
+**Installing apps**
 - [[Installing Apps]]
-- [[Using Apps]]
+- [[App Stores]]
+- [[How Apps Are Installed]]
 - [[Managing Apps]]
 
-**Reference**
+**Using apps**
+- [[Controls and Input]]
+- [[Windows and Appearance]]
+- [[Files and Privacy]]
 - [[Google Accounts and Play Services]]
-- [[Known Issues]]
-- [[Troubleshooting]]
-- [[Reporting Problems]]
 
 **Flags and advanced settings**
 - [[Flags]]
 - [[Flags Reference]]
 - [[Developer Menu]]
 
-**Behind the scenes**
+**Help**
+- [[Known Issues]]
+- [[Troubleshooting]]
+- [[Reporting Problems]]
+
+**About Mac.apk**
 - [[How Mac.apk Works]]
 - [[Design Decisions]]
 - [[For Developers and Publishers]]

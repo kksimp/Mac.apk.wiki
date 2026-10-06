@@ -30,7 +30,7 @@ Android apps draw with OpenGL ES or Vulkan. Mac.apk runs OpenGL ES through [ANGL
 
 ## Installed apps
 
-Installing an APK creates a real Mac app in your Applications folder, with the app's own name and icon. Inside it are the original APK, untouched and read in place the way Android reads an installed app, plus the app's native libraries, its converted code and its saved data. Each app runs as its own macOS process. See [[Managing Apps]].
+Each installed app becomes its own Mac app, with the APK, its libraries, its converted code and its saves inside. See [[How Apps Are Installed]].
 
 ## Google Play Services
 

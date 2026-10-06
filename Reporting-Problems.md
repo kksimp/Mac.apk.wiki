@@ -10,7 +10,7 @@ Bug reports are useful, and the alpha is when they matter most. If an app you ca
 - **What happened**, and what you expected instead. A screenshot is worth a lot.
 - **The app's log**, the single most useful attachment (see below).
 
-If the app came from Aurora Store, say which device profile Aurora is using; it should be **Pixel Tablet** (see [[Installing Apps]]).
+If the app came from Aurora Store, say which device profile Aurora is using; it should be **Pixel Tablet** (see [[App Stores]]).
 
 ## Finding the log
 

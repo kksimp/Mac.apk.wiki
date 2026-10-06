@@ -10,7 +10,7 @@ Redo [[Installation]] step 4 (**Settings → File types → Make Default**). If 
 
 ### Aurora Store won't download anything
 
-It needs the **Pixel Tablet** device profile and a fresh sign-in afterwards. See [[Installing Apps]].
+It needs the **Pixel Tablet** device profile and a fresh sign-in afterwards. See [[App Stores]].
 
 ### "Sign in with Google" does nothing in an app
 
@@ -22,15 +22,15 @@ In-app purchases aren't available on Mac.apk. See [[For Developers and Publisher
 
 ### Mac.apk asks for Touch ID when a store installs an app
 
-That's deliberate and can't be turned off. See [[Design Decisions]].
+That's on purpose, and you can't turn it off. See [[App Stores]].
 
 ### I trashed an app and lost my saves
 
-Saves live inside each app's bundle, so trashing the app deletes them. Uninstall from the Mac.apk control panel instead, which sets saves aside. See [[Managing Apps]].
+Saves live inside each app's bundle, so trashing the app deletes them. Uninstall from the Mac.apk window instead, which sets saves aside. See [[Managing Apps]].
 
 ### A game ignores the keyboard
 
-Try the window's **Controls** menu: **Arrow Keys as D-pad**, **Tilt Control** or **Space Bar Taps Center**. See [[Using Apps]].
+Try the window's **Controls** menu: **Arrow Keys as D-pad**, **Tilt Control** or **Space Bar Taps Center**. See [[Controls and Input]].
 
 ### Does Mac.apk work on an Intel Mac, or on macOS before 26.4?
 

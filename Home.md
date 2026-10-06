@@ -8,17 +8,21 @@ Mac.apk is in **alpha**. Some apps run beautifully, some run partially, and some
 
 ## Getting started
 
-- **[[Installation]]**: system requirements, the four one-time setup steps, and updating.
-- **[[Installing Apps]]**: double-click an APK, drag and drop, or install from F-Droid and Aurora Store inside Mac.apk.
-- **[[Using Apps]]**: trackpad and keyboard, game controls, the back button, resizing, dark mode, files, location.
-- **[[Managing Apps]]**: where installed apps live, where their saves live, and how to uninstall safely.
+- **[[Installation]]**: what you need, the four one-time setup steps, and updating Mac.apk.
 
-## Reference
+## Installing apps
 
-- **[[Google Accounts and Play Services]]**: signing in, licence checks, and what Play Services can and can't do here.
-- **[[Known Issues]]**: problems in specific apps in the current release.
-- **[[Troubleshooting]]**: answers to the questions people ask most.
-- **[[Reporting Problems]]**: what to include in a bug report and where to find logs.
+- **[[Installing Apps]]**: double-click an APK or drag it onto the window.
+- **[[App Stores]]**: install from F-Droid and Aurora Store inside Mac.apk, and the one setup step Aurora needs.
+- **[[How Apps Are Installed]]**: what's inside an installed app, why the first launch is slow, and how much space apps take.
+- **[[Managing Apps]]**: uninstalling without losing saves, updating, and starting an app over.
+
+## Using apps
+
+- **[[Controls and Input]]**: trackpad, keyboard, the Controls menu and game controllers.
+- **[[Windows and Appearance]]**: the back button, resizing and rotating, dark mode, copy and paste.
+- **[[Files and Privacy]]**: your folders and photos, permissions, location and the microphone.
+- **[[Google Accounts and Play Services]]**: signing in, licence checks, and what Play Services can do here.
 
 ## Flags and advanced settings
 
@@ -26,10 +30,16 @@ Mac.apk is in **alpha**. Some apps run beautifully, some run partially, and some
 - **[[Flags Reference]]**: every flag we support, with defaults.
 - **[[Developer Menu]]**: the hidden settings for testing and bug reports, and how to unlock them.
 
-## Behind the scenes
+## Help
+
+- **[[Known Issues]]**: problems in specific apps in the current release.
+- **[[Troubleshooting]]**: answers to the questions people ask most.
+- **[[Reporting Problems]]**: what to put in a bug report and where to find logs.
+
+## About Mac.apk
 
 - **[[How Mac.apk Works]]**: the architecture, at a high level.
-- **[[Design Decisions]]**: why Mac.apk does things the way it does, and what it will never do.
+- **[[Design Decisions]]**: why Mac.apk works the way it does, and what it won't do.
 - **[[For Developers and Publishers]]**: ads, in-app purchases, partnerships, and opting out.
 
 ## Links

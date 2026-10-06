@@ -8,7 +8,7 @@
 | **Apple Silicon** | M1, M2, M3, M4 or newer |
 | **Disk** | ~280 MB for Mac.apk and its runtime. Apps need more than their APK; see below |
 
-**Disk space.** An installed Android app is laid out the way Android itself lays one out: the APK stays as the installed app, its native libraries are unpacked next to it, and its code is converted for the Mac the first time it runs and kept so later launches are fast. An installed app takes roughly one and a half to three times the size of its APK, and a large 3D game can sit a few hundred megabytes above its APK. Uninstalling an app from the Mac.apk control panel reclaims all of it.
+**Disk space.** An installed app takes one and a half to three times the size of its APK, so budget for that if you install a lot of big games. [[How Apps Are Installed]] explains why.
 
 **macOS 26.4 is a hard floor.** Running Android apps that contain native code needs a platform capability Apple introduced in macOS 26.4. On earlier versions native Android code would fail intermittently and misleadingly rather than obviously, so Mac.apk checks for the capability at runtime and refuses to run native Android code without it. See [[Design Decisions]] for more.
 
@@ -42,4 +42,4 @@ The **File types** row shows a green check once Mac.apk opens all five formats. 
 
 ## Updating Mac.apk
 
-Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched. Each app picks up the new runtime the next time it launches, and that launch can be slow again while Mac.apk re-prepares the app.
+Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched. Each app picks up the new version the next time it opens, and that launch can be slow again while Mac.apk prepares the app.

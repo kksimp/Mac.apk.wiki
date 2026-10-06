@@ -1,26 +1,27 @@
 # Managing Apps
 
-## Every app is a real Mac app
+The Mac.apk window lists every Android app you've installed. Right-click an app there for **Get Info…**, **Uninstall** and more.
 
-Installing an Android app gives it its own entry in your **Applications** folder, with its own name and icon. "Crossy Road" becomes a Mac app called Crossy Road, launchable from the Dock, Spotlight or Launchpad, and pinnable like anything else. You don't need to open Mac.apk first.
-
-## Saved data lives inside the app
-
-**An Android app's saved data lives inside its own `.app`**, the same way the app does. One app, one bundle, nothing scattered around your home folder. That has one consequence worth knowing:
+## Don't drag apps to the Trash
 
 > [!WARNING]
-> Dragging an Android app to the Trash takes its saved data with it. Uninstall from the Mac.apk control panel instead.
+> An app's saved data lives inside the app (see [[How Apps Are Installed]]). Dragging it to the Trash deletes your saves too, and nothing warns you, because as far as macOS knows you just deleted an app. Uninstall from the Mac.apk window instead.
 
-Because the saves live inside the bundle, trashing the app yourself destroys them, and nothing warns you, because as far as macOS is concerned you just deleted an app.
+## Uninstalling
 
-## Uninstalling the right way
+Uninstalling from the Mac.apk window tells you how much saved data the app has, sets it aside, and then removes the app. If you reinstall the same version later, your saves come back. If you'd rather delete the saves too, tick the checkbox in the confirmation.
 
-Uninstalling from the Mac.apk control panel shows you how much saved data there is, sets that data aside before removing the app, and puts it back if you reinstall the same version. If you want the data destroyed too, there's a checkbox for that in the confirmation.
+Saves are kept **per version**. Reinstalling the exact version you removed restores them. Installing a different version starts fresh, and the old saves wait for their own version.
 
-Kept data is matched **per version**. Reinstalling the exact version you removed restores your saves; installing a different version starts fresh and leaves the old data waiting for its own version.
+## Updating an app
 
-The control panel is the place to see everything you have installed, and it names exactly what is about to go before it removes anything.
+- **From a store:** F-Droid and Aurora update apps the way they do on a phone, and the app keeps its data.
+- **From an APK:** right-click the app, choose **Get Info…**, then **Update from APK…**, and pick the newer APK.
 
-## Updating apps
+## Starting an app over
 
-An app updated through F-Droid or Aurora Store keeps its data. After a Mac.apk update, each app's next launch can be slow while Mac.apk re-prepares it.
+**Get Info… → Reset app…** deletes the app's saved data so it starts as if newly installed. There's no undo.
+
+## After updating Mac.apk
+
+Your apps and their saves are untouched. Each app's next launch can be slow while Mac.apk prepares it for the new version.
