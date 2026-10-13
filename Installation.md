@@ -42,4 +42,4 @@ The **File types** row shows a green check once Mac.apk opens all five formats. 
 
 ## Updating Mac.apk
 
-Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched. Each app picks up the new version the next time it opens, and that launch can be slow again while Mac.apk prepares the app.
+Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched, and each app stays at its own version. The next time an app opens it runs on the new Mac.apk, and that launch can be slow again while Mac.apk prepares the app.

@@ -29,7 +29,7 @@ Because the APK, its libraries and its prepared code all sit together, an instal
 
 ## One runtime for every app
 
-The Android runtime itself isn't copied into each app. Every installed app uses the one that comes with Mac.apk. That's why you install the runtime once in [[Installation]], and why updating Mac.apk updates every app at once: each app picks up the new runtime the next time it opens.
+The Android runtime itself isn't copied into each app. Every installed app uses the one that comes with Mac.apk, which is why you install the runtime once in [[Installation]]. Updating Mac.apk updates that runtime, not your apps: each app keeps its own version and saves, and runs on the new runtime the next time it opens. To update an app itself, see [[Managing Apps]].
 
 ![From click to running the app: click the icon, the shared runtime starts, the app is loaded, Android opens it, and it runs on your Mac](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/from-click-to-running.png)
 
