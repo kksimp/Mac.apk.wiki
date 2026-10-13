@@ -4,6 +4,8 @@ Mac.apk is a compatibility layer. It's the same idea as Wine, Proton or WSL: sof
 
 An Android app is roughly three things: code written in Java or Kotlin, sometimes native code written in C or C++, and its images, sounds and other files. Here's what Mac.apk does with each.
 
+![How an Android app runs on your Mac: the app code, native code and resources in an APK go through Mac.apk and come out as a real Mac app](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/how-mac-apk-works-overview.png)
+
 ## Java and Kotlin code
 
 Android apps ship this code as DEX, Android's own bytecode format. The first time an app runs, Mac.apk converts its DEX to standard Java bytecode and keeps the result, so later launches skip the work. That conversion is most of why the first launch is slow. The converter is open source: [dex2jvm](https://github.com/kksimp/dex2jvm).
@@ -27,6 +29,10 @@ Many apps, and nearly every game, include native libraries built for ARM process
 ## Graphics
 
 Android apps draw with OpenGL ES or Vulkan. Mac.apk runs OpenGL ES through [ANGLE](https://chromium.googlesource.com/angle/angle) and Vulkan through [MoltenVK](https://github.com/KhronosGroup/MoltenVK). Both end up on Apple's Metal, so the GPU does the drawing directly.
+
+## Putting it together
+
+![Inside Mac.apk: what is prepared on first launch, what runs while the app is open, and the parts of the Mac that do the work](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/inside-mac-apk.png)
 
 ## Installed apps
 

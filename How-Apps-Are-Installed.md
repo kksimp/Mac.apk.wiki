@@ -17,6 +17,8 @@ Everything that belongs to the app lives inside its `.app` bundle:
 
 Your shared folders (Pictures, Downloads and so on) are the exception. Those are your normal Mac folders, shared by every app. See [[Files and Privacy]].
 
+![What's inside an installed app: the original APK, native libraries, prepared code and your saved data, plus the shared Mac.apk runtime and your Mac's folders](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/inside-an-installed-app.png)
+
 ## Why the first launch is slow
 
 Preparing the app's code is the slow part, up to a minute for a large app. It happens once per app, and once more after you update Mac.apk. Later launches are fast.
@@ -28,6 +30,8 @@ Because the APK, its libraries and its prepared code all sit together, an instal
 ## One runtime for every app
 
 The Android runtime itself isn't copied into each app. Every installed app uses the one that comes with Mac.apk. That's why you install the runtime once in [[Installation]], and why updating Mac.apk updates every app at once: each app picks up the new runtime the next time it opens.
+
+![From click to running the app: click the icon, the shared runtime starts, the app is loaded, Android opens it, and it runs on your Mac](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/from-click-to-running.png)
 
 ## Why saves live inside the app
 

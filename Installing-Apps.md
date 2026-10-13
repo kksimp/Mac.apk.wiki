@@ -2,6 +2,8 @@
 
 There are three ways to install an Android app. Whichever you use, the app ends up as a Mac app in your Applications folder. [[How Apps Are Installed]] explains what happens behind the scenes.
 
+![Installing an Android app in four steps: pick an app, confirm, it becomes a Mac app, first launch](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/installing-an-app.png)
+
 > [!NOTE]
 > The first launch of any app is slow, up to a minute for a large one, while Mac.apk prepares it. It's working, not frozen. Later launches are fast.
 
