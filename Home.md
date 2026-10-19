@@ -6,7 +6,7 @@ Mac.apk is in **alpha**. Some apps run beautifully, some run partially, and some
 
 ![How an Android app runs on your Mac: the app code, native code and resources in an APK go through Mac.apk and come out as a real Mac app](https://raw.githubusercontent.com/wiki/kksimp/Mac.apk-Releases/images/how-mac-apk-works-overview.png)
 
-**[Download the latest release](https://github.com/kksimp/Mac.apk-Releases/releases/latest)** · **[Which apps work?](https://github.com/kksimp/Mac.apk-Releases/blob/main/COMPATIBILITY.md)**
+**[Download the latest release](https://github.com/kksimp/Mac.apk/releases/latest)** · **[Which apps work?](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md)**
 
 ## Getting started
 

@@ -23,4 +23,4 @@ F-Droid and Aurora Store both run on Mac.apk and can install apps for you, so yo
 
 ## Which apps work?
 
-The [compatibility list](https://github.com/kksimp/Mac.apk-Releases/blob/main/COMPATIBILITY.md) has every app we've tested by hand, and [[Known Issues]] covers problems in the current release.
+The [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md) has every app we've tested by hand, and [[Known Issues]] covers problems in the current release.

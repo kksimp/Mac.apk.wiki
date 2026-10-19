@@ -6,7 +6,7 @@ The first launch of an app is slow: Mac.apk prepares its code once, which can ta
 
 ### Double-clicking an APK opens a different app
 
-Redo [[Installation]] step 4 (**Settings → File types → Make Default**). If it still opens elsewhere, select any `.apk` in Finder, press **⌘I**, choose **Mac.apk** under **Open with**, click **Change All…**, and tell us in [issue #1](https://github.com/kksimp/Mac.apk-Releases/issues/1).
+Redo [[Installation]] step 4 (**Settings → File types → Make Default**). If it still opens elsewhere, select any `.apk` in Finder, press **⌘I**, choose **Mac.apk** under **Open with**, click **Change All…**, and tell us in [issue #1](https://github.com/kksimp/Mac.apk/issues/1).
 
 ### Aurora Store won't download anything
 
@@ -38,4 +38,4 @@ No, and it won't. See [[Design Decisions]].
 
 ### Something else is wrong
 
-Check [[Known Issues]] and the [compatibility list](https://github.com/kksimp/Mac.apk-Releases/blob/main/COMPATIBILITY.md), then [[report it|Reporting-Problems]].
+Check [[Known Issues]] and the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md), then [[report it|Reporting-Problems]].

@@ -20,6 +20,6 @@ Since v1.0.1666 the log doesn't record what you type: key presses and text-box c
 
 ## Where to send it
 
-Email Kaleb@voltare.us or [open an issue](https://github.com/kksimp/Mac.apk-Releases/issues/new).
+Email Kaleb@voltare.us or [open an issue](https://github.com/kksimp/Mac.apk/issues/new).
 
 Before reporting a freeze, check that it isn't the first launch: the first launch of an app (and the first after a Mac.apk update) can take up to a minute. See [[Troubleshooting]].

@@ -31,6 +31,6 @@
 - [[For Developers and Publishers]]
 
 **Links**
-- [Download](https://github.com/kksimp/Mac.apk-Releases/releases/latest)
-- [Compatibility list](https://github.com/kksimp/Mac.apk-Releases/blob/main/COMPATIBILITY.md)
-- [Open an issue](https://github.com/kksimp/Mac.apk-Releases/issues/new)
+- [Download](https://github.com/kksimp/Mac.apk/releases/latest)
+- [Compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md)
+- [Open an issue](https://github.com/kksimp/Mac.apk/issues/new)

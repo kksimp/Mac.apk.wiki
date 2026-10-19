@@ -18,7 +18,7 @@
 
 ### 1. Install Mac.apk
 
-Download the disk image from the [Releases page](https://github.com/kksimp/Mac.apk-Releases/releases/latest), open it, and drag **Mac.apk** into your **Applications** folder.
+Download the disk image from the [Releases page](https://github.com/kksimp/Mac.apk/releases/latest), open it, and drag **Mac.apk** into your **Applications** folder.
 
 Mac.apk is signed with an Apple Developer ID and notarized by Apple, so it opens normally: no right-click-to-open, no "unidentified developer" warning, and no trip to System Settings.
 
@@ -36,7 +36,7 @@ If you skip this, Mac.apk installs the runtime for you the first time you instal
 
 Open **Settings** (the gear at the top right), find **File types**, and click **Make Default**. macOS asks you to confirm; approve it, and `.apk` files plus the `.apkm`, `.xapk`, `.apks` and `.apkx` split-bundle formats belong to Mac.apk.
 
-The **File types** row shows a green check once Mac.apk opens all five formats. This works even when another app (an archive tool such as Keka, for example) has also claimed `.apk`. If `.apk` files still open elsewhere, select any `.apk` in Finder, press **⌘I**, choose **Mac.apk** under **Open with**, click **Change All…**, and please tell us in [issue #1](https://github.com/kksimp/Mac.apk-Releases/issues/1).
+The **File types** row shows a green check once Mac.apk opens all five formats. This works even when another app (an archive tool such as Keka, for example) has also claimed `.apk`. If `.apk` files still open elsewhere, select any `.apk` in Finder, press **⌘I**, choose **Mac.apk** under **Open with**, click **Change All…**, and please tell us in [issue #1](https://github.com/kksimp/Mac.apk/issues/1).
 
 **You're done.** Installing an Android app is now a double-click. Next: [[Installing Apps]].
 

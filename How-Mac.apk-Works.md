@@ -44,7 +44,9 @@ Lots of apps depend on Google Play Services. Mac.apk has its own implementation 
 
 ## What's open source
 
-- [dex2jvm](https://github.com/kksimp/dex2jvm), the DEX-to-Java converter, is Apache 2.0.
-- Mac.apk includes open-source components such as ANGLE, MoltenVK and the Vulkan loader, Capstone, libpng, libvpx, stb_vorbis, Bouncy Castle, a JRE built from OpenJDK, and Android platform resources built from AOSP. Their licences are in [THIRD_PARTY_NOTICES.txt](https://github.com/kksimp/Mac.apk-Releases/blob/main/THIRD_PARTY_NOTICES.txt).
+All of it. The source is in the [Mac.apk repository](https://github.com/kksimp/Mac.apk) under the [AGPL-3.0](https://github.com/kksimp/Mac.apk/blob/main/LICENSE), and a [commercial license](https://github.com/kksimp/Mac.apk/blob/main/COMMERCIAL.md) is available for companies that want to ship it without the AGPL's terms. [BUILDING.md](https://github.com/kksimp/Mac.apk/blob/main/BUILDING.md) explains how to build it.
 
-The rest of Mac.apk is closed source. For licensing, partnerships or acquisition, email Kaleb@voltare.us.
+- [dex2jvm](https://github.com/kksimp/dex2jvm), the DEX-to-Java converter, is also published on its own under Apache 2.0.
+- Mac.apk includes open-source components such as ANGLE, MoltenVK and the Vulkan loader, Capstone, libpng, libvpx, stb_vorbis, Bouncy Castle, a JRE built from OpenJDK, and Android platform resources built from AOSP. Their licences are in [THIRD_PARTY_NOTICES.txt](https://github.com/kksimp/Mac.apk/blob/main/THIRD_PARTY_NOTICES.txt).
+
+For commercial licensing or partnerships, email Kaleb@voltare.us.

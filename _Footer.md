@@ -1,1 +1,1 @@
-Mac.apk is free for personal, non-commercial use ([EULA](https://github.com/kksimp/Mac.apk-Releases/blob/main/EULA.md)). Questions or commercial licensing: Kaleb@voltare.us
+Mac.apk is open source under the [AGPL-3.0](https://github.com/kksimp/Mac.apk/blob/main/LICENSE), with a [commercial license](https://github.com/kksimp/Mac.apk/blob/main/COMMERCIAL.md) for companies. Questions or commercial licensing: Kaleb@voltare.us
