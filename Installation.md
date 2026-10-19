@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **macOS 26.4 (Tahoe) or newer** | Required, not recommended. macOS 27 works from v1.0.1702 |
-| **Apple Silicon** | M1, M2, M3, M4 or newer |
+| **Apple Silicon** | Any Apple Silicon Mac, including MacBook Neo |
 | **Disk** | ~280 MB for Mac.apk and its runtime. Apps need more than their APK; see below |
 
 **Disk space.** An installed app takes one and a half to three times the size of its APK, so budget for that if you install a lot of big games. [[How Apps Are Installed]] explains why.
