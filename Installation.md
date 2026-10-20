@@ -18,7 +18,7 @@
 
 ### 1. Install Mac.apk
 
-Download the disk image from the [Releases page](https://github.com/kksimp/Mac.apk/releases/latest), open it, and drag **Mac.apk** into your **Applications** folder.
+Download the disk image from the [Releases page](https://github.com/kksimp/Mac.apk/releases/latest), open it, and drag **Mac.apk** into your **Applications** folder. The **Applications** folder in your home folder (`~/Applications`) works too.
 
 Mac.apk is signed with an Apple Developer ID and notarized by Apple, so it opens normally: no right-click-to-open, no "unidentified developer" warning, and no trip to System Settings.
 
@@ -42,4 +42,4 @@ The **File types** row shows a green check once Mac.apk opens all five formats. 
 
 ## Updating Mac.apk
 
-Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched, and each app stays at its own version. The next time an app opens it runs on the new Mac.apk, and that launch can be slow again while Mac.apk prepares the app.
+Mac.apk doesn't update itself. When a newer release is out, download its disk image and drag the new Mac.apk over the old one in Applications. Your installed Android apps and their saved data are untouched, and each app stays at its own version. App data lives in `~/Library/Application Support/MacApk`, not inside Mac.apk, so replacing Mac.apk never touches it. Apps installed by an older Mac.apk that still keep their data inside the app move it there on their next launch. The next time an app opens it runs on the new Mac.apk, and that launch can be slow again while Mac.apk prepares the app.

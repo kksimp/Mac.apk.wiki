@@ -14,7 +14,7 @@ The menu stays unlocked until you quit Mac.apk, and it's hidden again the next t
 
 ### App files
 
-Shows where Mac.apk keeps app files, with a button to open that folder in Finder. **Change…** moves it. Leave this alone unless you have a reason; installed apps keep their saves inside their own app bundle either way (see [[Managing Apps]]).
+Shows Mac.apk's own working folder for testing, with a button to open it in Finder. **Change…** moves it. Leave this alone unless you have a reason. Installed apps don't keep their data there; **App data → Open App Data Folder**, in Settings with or without the menu, opens the folder where they do (see [[How Apps Are Installed]]).
 
 ### Advanced
 
@@ -48,5 +48,5 @@ These are in every app's **Get Info…** sheet (right-click an app in Mac.apk), 
 
 - **Environment overrides**: [[Flags]] for that app only.
 - **Update from APK…**: installs a newer APK of the same app over this one.
-- **Reset app…**: deletes the app's saved data and starts it fresh.
+- **Reset app (deletes saves)…**: deletes the app's saved data and starts it fresh.
 - **Copy debug launch command**: copies the Terminal command for running the app with its flags. Paste it into a bug report if we ask for it.

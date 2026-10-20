@@ -24,6 +24,10 @@ To keep an app light whatever your Mac uses, set `MACAPK_FOLLOW_SYSTEM_APPEARANC
 
 Copy and paste work both ways between Android apps and your Mac. Text an Android app copies lands on the Mac clipboard, and anything you copy on the Mac can be pasted into the app.
 
+## Now Playing
+
+When a music or podcast app plays something, macOS **Now Playing** in Control Center shows the title, artist and artwork. You can play and pause from there, and skip where the app supports it.
+
 ## Dock icons
 
 Each app's Dock icon is its own Android icon, shaped to match other Mac icons. The `MACAPK_ICON_ROUND` and `MACAPK_ICON_SCALE` flags change that if you prefer. See [[Flags Reference]].

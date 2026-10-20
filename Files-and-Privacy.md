@@ -1,8 +1,16 @@
 # Files and Privacy
 
-## Your files
+## Shared storage
 
-Android apps see the shared folders a phone has. On Mac.apk those are your real Mac folders:
+Every app sees the same storage, the way apps on a phone share the phone's internal storage. A folder one app makes there shows up in the others, so a game launcher can hand an emulator a file by its path, just as it would on a phone. On your Mac that storage is the folder `~/Library/Application Support/MacApk/sdcard`.
+
+Each app's own `Android/data`, `Android/obb` and `Android/media` folders stay private to that app, as on a phone. The rest of an app's private data (settings, saves, accounts) is in the app's own folder, not in shared storage. See [[How Apps Are Installed]].
+
+Apps installed before storage was shared move their own top-level folders into it the first time they open. If two apps had a folder with the same name, the folders are merged and nothing is overwritten.
+
+## Your Mac folders
+
+Some of the shared folders are your real Mac folders:
 
 | In the app | On your Mac |
 |---|---|
@@ -12,7 +20,9 @@ Android apps see the shared folders a phone has. On Mac.apk those are your real 
 | Download | `~/Downloads` |
 | Documents | `~/Documents` |
 
-Every app shares them, the same as on a phone, so a photo one app saves shows up in Finder and in other apps. Each app's private data stays inside the app itself (see [[How Apps Are Installed]]).
+So a photo one app saves shows up in Finder and in other apps. The camera folder, DCIM, stays in shared storage.
+
+To keep Android apps out of these Mac folders, open **Settings** in Mac.apk and turn off **Use my Mac's Downloads, Documents, Pictures, Movies and Music** under **App data**. Each app switches to ordinary folders in shared storage the next time it opens. Your files stay in your Mac folders. Turn it back on and the next launch uses your Mac folders again, moving in anything apps saved in the meantime.
 
 ## Photos
 

@@ -24,9 +24,17 @@ In-app purchases aren't available on Mac.apk. See [[For Developers and Publisher
 
 That's on purpose, and you can't turn it off. See [[App Stores]].
 
-### I trashed an app and lost my saves
+### I trashed an app. Are my saves gone?
 
-Saves live inside each app's bundle, so trashing the app deletes them. Uninstall from the Mac.apk window instead, which sets saves aside. See [[Managing Apps]].
+No. An app's data lives in its own folder in `~/Library/Application Support/MacApk`, and trashing the app leaves that folder alone. Put the app back from the Trash and it opens with its data. To remove the data as well, delete the app's folder (**Settings → App data → Open App Data Folder**). See [[Managing Apps]].
+
+### An app's sign-in opens in a small window, not my browser
+
+That's on purpose. When an app's sign-in page hands you back to the app, Mac.apk opens it in its own sign-in window, which closes by itself once you're signed in. Type your password there: your browser's saved passwords and passkeys aren't available in it. Signing in to a Google account still opens in your Mac's browser. See [[App Stores]].
+
+### Scrolling doesn't work in RetroArch's menu
+
+RetroArch ignores the mouse in its menu until you turn on **Settings → User Interface → Mouse Support** inside RetroArch, the same as on a phone. Click-and-drag and two-finger trackpad scrolling work without it.
 
 ### A game ignores the keyboard
 

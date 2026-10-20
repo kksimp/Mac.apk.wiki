@@ -38,6 +38,7 @@ An Android app on Mac.apk runs with your macOS account's permissions, like any o
 Some choices are easier to explain next to the feature they affect:
 
 - Why every store install asks for Touch ID: [[App Stores]]
-- Why an app's saves live inside the app: [[How Apps Are Installed]]
+- Why an app's data lives in its own folder, outside the app: [[How Apps Are Installed]]
+- Why every app sees the same shared storage: [[Files and Privacy]]
 - Why apps use your real Pictures, Downloads and Documents folders: [[Files and Privacy]]
 - Why there are no ads or in-app purchases: [[For Developers and Publishers]]

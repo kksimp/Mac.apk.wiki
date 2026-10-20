@@ -15,15 +15,15 @@ Mac.apk is in **alpha**. Some apps run beautifully, some run partially, and some
 ## Installing apps
 
 - **[[Installing Apps]]**: double-click an APK or drag it onto the window.
-- **[[App Stores]]**: install from F-Droid and Aurora Store inside Mac.apk, and the one setup step Aurora needs.
-- **[[How Apps Are Installed]]**: what's inside an installed app, why the first launch is slow, and how much space apps take.
-- **[[Managing Apps]]**: uninstalling without losing saves, updating, and starting an app over.
+- **[[App Stores]]**: install from F-Droid, Aurora Store and the Epic Games Store inside Mac.apk, signing in, and the one setup step Aurora needs.
+- **[[How Apps Are Installed]]**: what's inside an installed app, where its data lives, why the first launch is slow, and how much space apps take.
+- **[[Managing Apps]]**: uninstalling, where saves go, updating, and starting an app over.
 
 ## Using apps
 
-- **[[Controls and Input]]**: trackpad, keyboard, the Controls menu and game controllers.
-- **[[Windows and Appearance]]**: the back button, resizing and rotating, dark mode, copy and paste.
-- **[[Files and Privacy]]**: your folders and photos, permissions, location and the microphone.
+- **[[Controls and Input]]**: trackpad, mouse wheel, keyboard, Android TV apps, the Controls menu, game controllers and game launchers.
+- **[[Windows and Appearance]]**: the back button, resizing and rotating, dark mode, copy and paste, Now Playing.
+- **[[Files and Privacy]]**: shared storage, your folders and photos, permissions, location and the microphone.
 - **[[Google Accounts and Play Services]]**: signing in, licence checks, and what Play Services can do here.
 
 ## Flags and advanced settings

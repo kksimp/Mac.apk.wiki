@@ -19,7 +19,7 @@ Drag an APK onto the Mac.apk window. Same result, handy when Mac.apk is already 
 
 ## From an app store
 
-F-Droid and Aurora Store both run on Mac.apk and can install apps for you, so you don't have to hunt for APK files. See [[App Stores]].
+F-Droid, Aurora Store and the Epic Games Store run on Mac.apk and can install apps for you, so you don't have to hunt for APK files. See [[App Stores]].
 
 ## Which apps work?
 
