@@ -1,11 +1,10 @@
 # Known Issues
 
-Problems in specific apps in **v1.0.2301**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
+Problems in specific apps in **v1.0.2303**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
 
 - **On macOS 27, use v1.0.1702 or later.** Earlier versions freeze Unity games (Subway Surfers, Crossy Road and others) on an empty window at startup on macOS 27.
 - **Among Us** moves with the keyboard only when you turn it on: open the app's **Controls** menu and choose **Arrow Keys as D-pad**, then move with the arrow keys. The on-screen joystick (click and drag) works either way.
-- **Xbox app:** after you sign in, the screen goes black. We're working on it.
-- **Swipe-steering games** (Subway Surfers) may feel twitchier with v1.0.2301's trackpad scrolling. `MACAPK_SCROLL_SCALE=0.5` brings back the old feel; see [[Flags Reference]].
+- **Swipe-steering games** (Subway Surfers) may feel twitchier with v1.0.2303's trackpad scrolling. `MACAPK_SCROLL_SCALE=0.5` brings back the old feel; see [[Flags Reference]].
 - **Rocket League Sideswipe:** the first launch after an install stays black for a while before the game appears.
 - **Geometry Dash Meltdown:** its full-screen ads play, but the game still breaks after one.
 - **Asphalt Legends** can sit on its logo for about half a minute the first time it starts after macOS clears its graphics cache (after an update, for example). It's preparing its shaders, not frozen.
