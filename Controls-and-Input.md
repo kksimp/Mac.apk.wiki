@@ -2,7 +2,9 @@
 
 ## Trackpad and mouse
 
-Click to tap. Click and drag to swipe or drag. Two fingers on the trackpad act like two fingers on a phone screen: pinch to zoom, and apps that need a two-finger hold or gesture get one.
+Click to tap. Click and drag to swipe or drag. Two fingers on the trackpad act like two fingers on a phone screen: pinch to zoom, twist to rotate, and apps that need a two-finger hold or gesture get one. A two-finger pan moves content as far as your fingers move.
+
+Apps see your mouse as an Android mouse: right-click and middle-click reach the app (right-drag tilts or rotates a map), Shift, Ctrl, Option and Command travel with clicks and drags, the back and forward side buttons go Back and Forward, and moving the pointer over an app shows hover effects.
 
 If swipes in a game go too far or not far enough, the `MACAPK_SCROLL_SCALE` flag adjusts them. See [[Flags Reference]].
 

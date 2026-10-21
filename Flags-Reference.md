@@ -23,7 +23,7 @@ The Controls menu in each app's menu bar sets these for you and remembers your c
 | `MACAPK_ARROW_PAD=1` | Off | Arrow keys act as a game controller's d-pad. |
 | `MACAPK_TILT_CONTROL=1` | Off | Arrow keys tilt the "phone" for games you steer by tilting. |
 | `MACAPK_SPACE_TAP=1` | Off | The space bar taps the middle of the screen. |
-| `MACAPK_SCROLL_SCALE=<0.05 to 4.0>` | `0.5` | How far a two-finger trackpad swipe moves in the app. Raise it for longer swipes, lower it for shorter ones. |
+| `MACAPK_SCROLL_SCALE=<0.05 to 4.0>` | `1.0` | How far a two-finger trackpad swipe moves in the app. Raise it for longer swipes, lower it for shorter ones. Before v1.0.2301 the default was `0.5`; set `0.5` to get that feel back. |
 | `MACAPK_SCROLL_NO_MOMENTUM=0` | Momentum off | Lets a swipe keep coasting after your fingers lift, the way macOS scrolling does. It's off by default because swipe-to-steer games feel much better without it. |
 
 ## Network, devices and printing

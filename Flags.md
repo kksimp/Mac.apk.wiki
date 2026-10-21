@@ -54,7 +54,7 @@ Delete the line from Get Info or Default environment, or leave it out of the Ter
 |---|---|
 | You want an app to stay in light mode | `MACAPK_FOLLOW_SYSTEM_APPEARANCE=0` |
 | An app hangs on its loading screen while online | `MACAPK_OFFLINE=1` |
-| Swipes in a game go too far, or not far enough | `MACAPK_SCROLL_SCALE=0.35` or `MACAPK_SCROLL_SCALE=0.8` |
+| Swipes in a game go too far, or not far enough | `MACAPK_SCROLL_SCALE=0.5` or `MACAPK_SCROLL_SCALE=1.5` |
 | A game runs hot or drains the battery | `MACAPK_MAX_FPS=60` |
 | An app should print to one particular printer | `MACAPK_PRINT_DESTINATION=<printer queue name>` |
 | An app that used to work can't find its own files | `MACAPK_EXTRACT_ASSETS=1` |
