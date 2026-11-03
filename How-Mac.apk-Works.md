@@ -40,7 +40,7 @@ Each installed app becomes its own Mac app, with the APK, its libraries, its con
 
 ## Google Play Services
 
-Lots of apps depend on Google Play Services. Mac.apk has its own implementation of the parts most apps use, and it identifies itself as a Mac.apk device. See [[Google Accounts and Play Services]].
+Lots of apps depend on Google Play Services. Mac.apk has its own implementation of the parts most apps use, and it identifies itself as a Mac.apk device. See [[Google Accounts and Play Services]]. You can also install Google's own Play Store and Play services and switch to them; see [[Google Play Store]].
 
 ## What's open source
 

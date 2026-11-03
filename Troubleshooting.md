@@ -14,7 +14,7 @@ It needs the **Pixel Tablet** device profile and a fresh sign-in afterwards. See
 
 ### "Sign in with Google" does nothing in an app
 
-Some apps require Google's own signed Play Services, which Mac.apk honestly doesn't have. Use the app's other sign-in options. See [[Google Accounts and Play Services]].
+Some apps require Google's own signed Play Services, which Mac.apk honestly doesn't have. Use the app's other sign-in options. See [[Google Accounts and Play Services]], and [[Google Play Store]] if you want to run Google's own Play services.
 
 ### I can't buy anything in an app
 

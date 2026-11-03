@@ -8,6 +8,8 @@ Android app stores run on Mac.apk, and they can install apps. Install a store on
 
 ## Aurora Store
 
+Besides the stores below, you can run Google's own Play Store inside Mac.apk; see [[Google Play Store]].
+
 [Aurora Store](https://auroraoss.com) is an open-source client for the Google Play catalog, so it gets you the same apps you'd find on a phone.
 
 > [!IMPORTANT]

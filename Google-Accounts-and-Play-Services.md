@@ -9,7 +9,7 @@ Apps that sign you in to a Google account through a web page (an email app's "Si
 An app's own **"Continue with Google"** button uses the account you added in Accounts: you pick the account, and the app receives a sign-in made for that app alone. If no account is added yet, the app offers to add one.
 
 > [!NOTE]
-> **Outside the Mac.apk account, "Sign in with Google" doesn't work.** Some apps only offer Google sign-in when Google Play Services itself is signed by Google. Mac.apk's Play Services is its own implementation and is honestly not, and Mac.apk will never pretend otherwise. In those apps the Google button does nothing or reports an error, exactly as on a phone without Google's Play Services. Use the app's other sign-in options instead. **Reddit** is one of these: sign in with your email or username. (Reddit picks its sign-in method from its servers; where it picks Android's Credential Manager, the Mac.apk account works.)
+> **Outside the Mac.apk account, "Sign in with Google" doesn't work.** Some apps only offer Google sign-in when Google Play Services itself is signed by Google. Mac.apk's built-in Play Services is its own implementation and is honestly not, and Mac.apk will never pretend otherwise. In those apps the Google button does nothing or reports an error, exactly as on a phone without Google's Play Services. Use the app's other sign-in options instead. **Reddit** is one of these: sign in with your email or username. (Reddit picks its sign-in method from its servers; where it picks Android's Credential Manager, the Mac.apk account works.)
 
 ## Licensing
 
@@ -25,6 +25,6 @@ Mac.apk ships its own implementation of the parts of Google Play Services most a
 | Play licence checks, using your account | | **Play Integrity**: a hardware-attested verdict Mac.apk can't honestly give |
 | | | Apps that insist on Google's own signed Play Services package |
 
-Want the real Google Play Store and Google's own Play services? See [[Google Play Store]].
+Everything above describes Mac.apk's **built-in** Play services. If you'd rather run Google's own Play Store and Play services, you can install them yourself and turn on **Use Google GMS**; see [[Google Play Store]]. Play Billing, Play Integrity and the hardware checks stay unavailable either way.
 
 Mac.apk isn't a Google-certified Android device and doesn't claim to be. See [[Design Decisions]].
