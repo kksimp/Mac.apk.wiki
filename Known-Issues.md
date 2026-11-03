@@ -2,6 +2,7 @@
 
 Problems in specific apps in **v1.0.2303**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
 
+- **Google Play is extra slow on its first launch after an update.** After Mac.apk updates, every app re-optimizes its code once on its next launch. Most apps take a few seconds. Google Play takes much longer: the Play Store is usable in about 10 seconds, but Play as a whole takes roughly 30 to 40 seconds, because Google Play services re-optimizes too. The Play window stays up and shows it loading. Later launches are fast.
 - **On macOS 27, use v1.0.1702 or later.** Earlier versions freeze Unity games (Subway Surfers, Crossy Road and others) on an empty window at startup on macOS 27.
 - **Among Us** moves with the keyboard only when you turn it on: open the app's **Controls** menu and choose **Arrow Keys as D-pad**, then move with the arrow keys. The on-screen joystick (click and drag) works either way.
 - **Swipe-steering games** (Subway Surfers) may feel twitchier with v1.0.2303's trackpad scrolling. `MACAPK_SCROLL_SCALE=0.5` brings back the old feel; see [[Flags Reference]].
