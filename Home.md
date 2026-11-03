@@ -25,6 +25,7 @@ Mac.apk is in **alpha**. Some apps run beautifully, some run partially, and some
 - **[[Windows and Appearance]]**: the back button, resizing and rotating, dark mode, copy and paste, Now Playing.
 - **[[Files and Privacy]]**: shared storage, your folders and photos, permissions, location and the microphone.
 - **[[Google Accounts and Play Services]]**: signing in, licence checks, and what Play Services can do here.
+- **[[Google Play Store]]**: installing the real Play Store and Google services, the Use Google GMS switch, and installing apps from Play
 
 ## Flags and advanced settings
 

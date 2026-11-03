@@ -25,4 +25,6 @@ Mac.apk ships its own implementation of the parts of Google Play Services most a
 | Play licence checks, using your account | | **Play Integrity**: a hardware-attested verdict Mac.apk can't honestly give |
 | | | Apps that insist on Google's own signed Play Services package |
 
+Want the real Google Play Store and Google's own Play services? See [[Google Play Store]].
+
 Mac.apk isn't a Google-certified Android device and doesn't claim to be. See [[Design Decisions]].

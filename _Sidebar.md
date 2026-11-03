@@ -14,6 +14,7 @@
 - [[Windows and Appearance]]
 - [[Files and Privacy]]
 - [[Google Accounts and Play Services]]
+- [[Google Play Store]]
 
 **Flags and advanced settings**
 - [[Flags]]
