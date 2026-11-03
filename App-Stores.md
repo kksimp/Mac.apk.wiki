@@ -6,9 +6,11 @@ Android app stores run on Mac.apk, and they can install apps. Install a store on
 
 [F-Droid](https://f-droid.org) is the open-source Android app catalog. Install the F-Droid APK, open it, and everything in its catalog is a tap away.
 
-## Aurora Store
+## Google Play Store
 
-Besides the stores below, you can run Google's own Play Store inside Mac.apk; see [[Google Play Store]].
+You can run Google's own Play Store inside Mac.apk; see [[Google Play Store]].
+
+## Aurora Store
 
 [Aurora Store](https://auroraoss.com) is an open-source client for the Google Play catalog, so it gets you the same apps you'd find on a phone.
 
