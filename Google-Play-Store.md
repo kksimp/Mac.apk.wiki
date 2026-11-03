@@ -53,7 +53,9 @@ Install all three before you open the Play Store. It checks that the other two a
 
 Open Mac.apk's **Settings**, find **Google services**, and turn on **Use Google GMS**. The section shows a check mark next to each of the three apps once it's installed.
 
-You never open Google Play services or Google Services Framework yourself. They have no window; Mac.apk starts them in the background when you open an app, the way a phone does at boot. The first time you open an app after turning the switch on, Mac.apk adds a background item named Mac.apk under **System Settings > General > Login Items**. If macOS asks you to approve it, approve it. The Settings section has an **Open Login Items** button if it's waiting.
+You never open Google Play services or Google Services Framework yourself. They have no window; Mac.apk starts them in the background when you open an app, the way a phone does at boot. The first time you open an app after turning the switch on, Mac.apk adds a background item named Mac.apk under **System Settings > General > Login Items**, and macOS may ask you to approve it. **Approve it.** Here is why: Google Play services and the Services Framework need to keep running behind your apps, and macOS only lets an app start a background helper that you have allowed in Login Items. Without that approval the helper can't start, so the Play Store has nothing to talk to and won't work. The item doesn't open any window or run at login on its own; it only runs while an Android app is open, and it goes away when you turn the switch off.
+
+If the approval is still waiting, the Settings section shows an **Open Login Items** button that takes you straight there.
 
 The change applies the next time each app opens.
 
