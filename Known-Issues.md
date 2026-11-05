@@ -1,7 +1,8 @@
 # Known Issues
 
-Problems in specific apps in **v1.0.2377**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
+Problems in specific apps in **v1.0.2379**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
 
+- **F-Droid installs one app at a time.** If you tap Install on several apps, the later ones show "waiting to start download" until the earlier downloads finish. When an app's turn comes, Mac.apk asks for Touch ID before it installs.
 - **The first launch of each app after an update is slower, once.** Mac.apk rebuilds the app's converted code and native translations for the new version; every launch after that is back to normal speed.
 - **Google Play is extra slow on its first launch after an update.** After Mac.apk updates, every app re-optimizes its code once on its next launch. Most apps take a few seconds. Google Play takes much longer: the Play Store is usable in about 10 seconds, but Play as a whole takes roughly 30 to 40 seconds, because Google Play services re-optimizes too. The Play window stays up and shows it loading. Later launches are fast.
 - **On macOS 27, use v1.0.1702 or later.** Earlier versions freeze Unity games (Subway Surfers, Crossy Road and others) on an empty window at startup on macOS 27.
