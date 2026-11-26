@@ -1,7 +1,11 @@
 # Known Issues
 
-Problems in specific apps in **v1.0.2379**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
+Problems in specific apps in **v1.0.2404**. For the full per-app picture, see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
 
+- **FluffyChat** shows a white screen when it starts. A fix is planned.
+- **Saber** shows a black screen when it starts. A fix is planned.
+- **NewPipe** video can stall and buffer, the same as in other apps. A fix is planned.
+- **In games, the mouse does not act as touch** in Minecraft (looking around), Subway Surfers, Alto's Adventure, Fruit Ninja and Temple Run 2. A planned optional control will make the mouse act as touch.
 - **F-Droid installs one app at a time.** If you tap Install on several apps, the later ones show "waiting to start download" until the earlier downloads finish. When an app's turn comes, Mac.apk asks for Touch ID before it installs.
 - **The first launch of each app after an update is slower, once.** Mac.apk rebuilds the app's converted code and native translations for the new version; every launch after that is back to normal speed.
 - **Google Play is extra slow on its first launch after an update.** After Mac.apk updates, every app re-optimizes its code once on its next launch. Most apps take a few seconds. Google Play takes much longer: the Play Store is usable in about 10 seconds, but Play as a whole takes roughly 30 to 40 seconds, because Google Play services re-optimizes too. The Play window stays up and shows it loading. Later launches are fast.
@@ -14,7 +18,7 @@ Problems in specific apps in **v1.0.2379**. For the full per-app picture, see th
 - **Hill Climb Racing 1.71.1** crashes at startup. 1.72.2 works.
 - **Hill Climb Racing 2 1.76.0** does not start: its protected native library stops it before the first screen.
 - **ytdlnis:** its preview player pauses for a while about 13 seconds into a video, because YouTube slows that kind of request. Downloads are not affected. Searching or pasting a link can crash inside ytdlnis's NewPipe extractor (also on phones); set ytdlnis's Settings > General > Data fetching extractor to yt-dlp.
-- **SmartTube** (Android TV) browses and plays, but sound, seeking and the player controls have not been checked by hand yet.
+- **SmartTube** (Android TV) has not been tested on this release.
 - **Thunderbird:** Sign in with Google works, but logging in to Thunderbird itself fails.
 - **Fortnite** doesn't run: it stops at Epic's anti-cheat, which Mac.apk doesn't and won't get around.
 - Some apps still run only partially or not at all; see the [compatibility list](https://github.com/kksimp/Mac.apk/blob/main/COMPATIBILITY.md).
